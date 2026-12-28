@@ -24,6 +24,8 @@ def build():
         "ENTERPRISE-LICENSE.md",
         "licenses/Octop-MIT.txt",
         "docs/screenshots/risen-logistics-workbench.png",
+        "docs/screenshots/risen-experts-demo.png",
+        "docs/screenshots/risen-automation-demo.png",
         "scripts/check_repo_privacy.py",
         "launch.py",
         "启动RiSen物流应用.cmd",

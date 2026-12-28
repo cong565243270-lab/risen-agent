@@ -4,7 +4,7 @@ import re
 import subprocess
 from pathlib import PurePosixPath
 
-IMAGE_SHA256 = {"docs/screenshots/risen-logistics-workbench.png": "be02832079ac774900d8abaec5321fc14e3d5e194eac8d0eeb50e4c7de9486c7"}
+IMAGE_SHA256 = {'docs/screenshots/risen-logistics-workbench.png': 'be02832079ac774900d8abaec5321fc14e3d5e194eac8d0eeb50e4c7de9486c7', 'docs/screenshots/risen-experts-demo.png': 'b5a52bd1e5d3fbbe1e427b333af32358f9088df2b01c9e31a64042c45d1cb10e', 'docs/screenshots/risen-automation-demo.png': '6df074295fd800341b86befc43b25a9cc7c8ddd6e77f554a49cd986c9aa4f72f'}
 ALLOWED_SUFFIXES = {".py", ".js", ".cjs", ".css", ".html", ".yaml", ".csv", ".json", ".md", ".txt", ".cmd"}
 ALLOWED_ROOT = {".gitignore", "README.md", "ENTERPRISE-LICENSE.md", "launch.py", "requirements.txt", "requirements-dev.txt"}
 ALLOWED_DIRS = {"freight", "plugin", "samples", "docs", "tools", "tests", "scripts", "licenses"}
