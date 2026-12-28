@@ -1,0 +1,15 @@
+id: freight
+version: 1.0.0
+name: RiSen 国际物流
+author: 国际物流项目组
+kind: tool
+description: 运输追踪、知识检索及坐席工作台。仅限已授权员工。
+group: ops
+entry: main.py
+apps:
+  - id: desk
+    name: 物流工作台
+    icon: truck
+    mode: esm
+    entry: ui/dist/index.js
+    order: 1
